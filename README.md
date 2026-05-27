@@ -1,3 +1,8 @@
+> [!WARNING]
+> **Este paquete está deprecado y ya no recibe actualizaciones.**
+> 
+> Por favor usa la versión actualizada y mejorada: **[reposynapse](https://www.npmjs.com/package/reposynapse)**
+
 # reposynapse
 
 Universal MCP server that analyzes any codebase and provides structured context to AI assistants. Dynamic, accurate, and token-efficient.
