@@ -1,3 +1,5 @@
+> **Archivado.** Este proyecto continúa en [Jul879n/reposynapse](https://github.com/Jul879n/reposynapse) (npm `reposynapse` ≥ 2.0.0).
+
 > [!WARNING]
 > **Este paquete está deprecado y ya no recibe actualizaciones.**
 > 
